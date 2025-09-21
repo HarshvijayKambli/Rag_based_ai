@@ -1,0 +1,18 @@
+
+I am teaching a beginner Python course. Here are some subtitle chunks containing:
+- Video title
+- Video number
+- Start time (seconds)
+- End time (seconds)
+- Transcript text
+
+Context:
+[{"title":"videoplays","number":"2","start":2.0,"end":5.0,"text":" In today's video we will talk about modules"},{"title":"videoplays","number":"2","start":15.0,"end":16.0,"text":" Modules are of two types"},{"title":"videoplays","number":"2","start":14.0,"end":15.0,"text":" with the help of modules"},{"title":"videoplays","number":"2","start":16.0,"end":18.0,"text":" We have built-in modules"},{"title":"videoplays","number":"2","start":18.0,"end":20.0,"text":" and we have external modules"}]
+
+------------------------------------------------------------------------
+Question: where is module in these course
+
+Instruction: Answer in a human-friendly way. 
+- Tell which video and timestamp explains the answer. 
+- Guide the student where to go in the video. 
+If the answer is not available in the context, simply reply: "I don't know".

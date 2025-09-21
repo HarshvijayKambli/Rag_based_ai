@@ -1,0 +1,61 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 0.0,
+            "end": 2.84,
+            "text": " Welcome back to 100 days of code"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 2.84,
+            "end": 6.0,
+            "text": " Today I want to tell you a story of my personal life"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 6.0,
+            "end": 10.4,
+            "text": " When I was in my second year of college, I knew C C++ very well"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 10.4,
+            "end": 14.120000000000001,
+            "text": " I was doing coding, I knew coding, I knew HTML"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 14.120000000000001,
+            "end": 17.88,
+            "text": " But I was not able to work in the industry in any way"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 17.88,
+            "end": 21.12,
+            "text": " Maybe I was not getting any C C++ project"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 21.12,
+            "end": 24.48,
+            "text": " Now I am not saying that C C++ is a bad programming language"
+        },
+        {
+            "number": "1",
+            "title": "videoplays",
+            "start": 24.48,
+            "end": 28.560000000000002,
+            "text": " I have made many conditional related programs with the help of C++"
+        }
+    ],
+    "text": " Welcome back to 100 days of code Today I want to tell you a story of my personal life When I was in my second year of college, I knew C C++ very well I was doing coding, I knew coding, I knew HTML But I was not able to work in the industry in any way Maybe I was not getting any C C++ project Now I am not saying that C C++ is a bad programming language I have made many conditional related programs with the help of C++"
+}

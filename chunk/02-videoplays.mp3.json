@@ -1,0 +1,96 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 0.0,
+            "end": 2.0,
+            "text": " Welcome back to 100 days of code"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 2.0,
+            "end": 5.0,
+            "text": " In today's video we will talk about modules"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 5.0,
+            "end": 7.0,
+            "text": " and what is PIP"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 7.0,
+            "end": 10.0,
+            "text": " Modules are basically used to borrow other's code"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 10.0,
+            "end": 14.0,
+            "text": " You can use other's code in your Python program"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 14.0,
+            "end": 15.0,
+            "text": " with the help of modules"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 15.0,
+            "end": 16.0,
+            "text": " Modules are of two types"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 16.0,
+            "end": 18.0,
+            "text": " We have built-in modules"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 18.0,
+            "end": 20.0,
+            "text": " and we have external modules"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 20.0,
+            "end": 22.0,
+            "text": " which are installed with the help of PIP"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 22.0,
+            "end": 25.0,
+            "text": " External modules are those codes which are written by people"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 25.0,
+            "end": 28.0,
+            "text": " and they want you to use their code in your Python program"
+        },
+        {
+            "number": "2",
+            "title": "videoplays",
+            "start": 28.0,
+            "end": 30.0,
+            "text": " You can use them in your phone"
+        }
+    ],
+    "text": " Welcome back to 100 days of code In today's video we will talk about modules and what is PIP Modules are basically used to borrow other's code You can use other's code in your Python program with the help of modules Modules are of two types We have built-in modules and we have external modules which are installed with the help of PIP External modules are those codes which are written by people and they want you to use their code in your Python program You can use them in your phone"
+}
